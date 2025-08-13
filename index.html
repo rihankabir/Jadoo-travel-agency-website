@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Travel website</title>
+
+  <link rel="stylesheet" href="asset/aos/aos.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="asset/dist/assets/owl.carousel.min.css">
+  <link rel="stylesheet" href="asset/dist/assets/owl.theme.default.min.css">
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/media.css">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+<header>
+ <div class="hero-shape"></div>
+<div class="container">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/jado.png" class="img-fluid logo" alt="logo">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse menu" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <!-- Main Nav Items -->
+          <li class="nav-item">
+            <a class="nav-link active me-5 listy1" aria-current="page" href="index.html">Destinations</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link me-5 listy1" href="#">Hotels</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link me-5 listy1" href="#">Flights</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link me-5 listy1" href="#">Bookings</a>
+          </li>
+
+          <!-- Spacer: 60px -->
+          <li class="nav-item listy" style="margin-left: 30px;"></li>
+
+          <!-- Login, Sign Up, Language -->
+          <li class="nav-item">
+            <a class="nav-link me-4 lazy " href="#" data-bs-toggle="modal"
+            data-bs-target="#loginModal">Login</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link me-4 lazy btn btn-done" href="#">Sign Up</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false" id="languageDropdown">
+              EN
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+              <li><a class="dropdown-item" href="#">EN</a></li>
+              <li><a class="dropdown-item" href="#">FR</a></li>
+              <li><a class="dropdown-item" href="#">DE</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</div>
+</header>
+<!-- Login Modal -->
+<div
+  class="modal fade"
+  id="loginModal"
+  tabindex="-1"
+  aria-labelledby="loginModalLabel"
+  aria-hidden="true"
+>
+  <div class="modal-dialog">
+    <form class="modal-content needs-validation" novalidate>
+      <div class="modal-header">
+        <h5 class="modal-title" id="loginModalLabel">Login</h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="modal-body">
+        <div class="mb-3">
+          <label for="loginEmail" class="form-label">Email address</label>
+          <input
+            type="email"
+            class="form-control"
+            id="loginEmail"
+            required
+          />
+          <div class="invalid-feedback">Please enter your email.</div>
+        </div>
+        <div class="mb-3">
+          <label for="loginPassword" class="form-label">Password</label>
+          <input
+            type="password"
+            class="form-control"
+            id="loginPassword"
+            required
+          />
+          <div class="invalid-feedback">Please enter your password.</div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button
+          type="button"
+          class="btn btn-secondary"
+          data-bs-dismiss="modal"
+        >
+          Close
+        </button>
+        <button type="submit" class="btn btn-primary">Login</button>
+      </div>
+    </form>
+  </div>
+</div>
+<div class="hero-shape-img">
+    <img src="images/ddd.png" alt="Shape Background">
+  </div>
+<!--hero section start-->
+<section class="hero" data-aos="fade-up"
+     data-aos-duration="3000">
+   
+  <div class="container">
+<div class="row">
+<div class="col-lg-6 mt-5 order-2 order-lg-1">
+  <div class="text mt-5">
+    <h1 class="text1">BEST DESTINATIONS AROUND THE WORLD</h1>
+    <h2 class="text2 mt-4 position-relative">Travel, enjoy <img src="images/underline.png" alt="" class="img-fluid underline-img">
+and live a new
+and full life</h2>
+<p class="p_text mt-4">Built Wicket longer admire do barton vanity itself do in it. Preferred to sportsmen it engrossed listening. Park gate sell they west hard for the.</p>
+ <div class="d-flex align-items-center gap-3  text-center content1">
+            <a href="#" class="btn btn_sw btn_get btn_hw text-center">Find out more</a>
+            <div class="d-flex align-items-center gap-3  text-center"><img src="images/Play button.png" class="img-fluid mt-4"> </div>
+             <div class="d-flex align-items-center gap-3 mt-3 meao "><p class="text-center watch_1 ">Play Demo</p>
+            </div>
+          </div>
+        </div>
+      </div>
+<div class="col-lg-6 order-1">
+<div class="banner">
+<img src="images/hero.png" class=" banner1">
+</div>
+</div>
+</div>
+</div>
+</section>
+<!--hero section end-->
+<!--category section start-->
+<section class="services-section position-relative py-4" data-aos="fade-up"
+     data-aos-duration="3000">
+  <!-- Stars background -->
+  <img src="images/stars.png" class="stars-bg position-absolute" alt="stars">
+
+  <div class="container text-center">
+    <p class="text-uppercase text-secondary small fw-bold mb-4">Category</p>
+    <h2 class="fw-bold mb-5 text6">We Offer Best Services</h2>
+
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="service-card position-relative p-4 h-100  bg-white custom-card">
+          <img src="images/first.png" alt="Calculated Weather" class="mb-3 img-fluid mt-2">
+          <h5 class="fw-bold mt-2 text5">Calculated Weather</h5>
+          <p class="text-muted small mb-0">
+            Built Wicket longer admire do barton vanity itself do in it.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-md-6 col-lg-3 position-relative">
+        <div class="service-card p-4 h-100  bg-white custom-card position-relative">
+           <!-- Red shape -->
+          <img src="images/red.png" class="red-shape position-absolute" alt="red shape">
+          <img src="images/biman.png" alt="Best Flights" class="mb-3 ">
+          <h5 class="fw-bold">Best Flights</h5>
+          <p class="text-muted small mb-0">
+            Engrossed listening. Park gate sell they west hard for the.
+          </p>
+          <div class="red-shape-mask"></div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="service-card p-4 h-100  bg-white custom-card">
+          <img src="images/mike.png" alt="Local Events" class="mb-3 img-fluid mickel">
+          <h5 class="fw-bold">Local Events</h5>
+          <p class="text-muted small mb-0">
+            Barton vanity itself do in it. Preferred to men it engrossed listening.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="service-card p-4 h-100  bg-white custom-card">
+          <img src="images/setting.png" alt="Customization" class="mb-3 img-fluid">
+          <h5 class="fw-bold">Customization</h5>
+          <p class="text-muted small mb-0">
+            We deliver outsourced aviation services for military customers.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--category section end-->
+
+<!--sale section-->
+<section class="sale position-relative" data-aos="fade-up"
+     data-aos-duration="3000">
+  <div class="container text-center">
+    <p class="noah">Top Selling</p>
+    <h2 class="text6">Top Destinations</h2>
+     <div class="cards-wrapper mt-5">
+        <div class="row g-4 justify-content-center">
+          <!-- Card 1 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card-custom">
+              <img src="images/firsty1.png" class="w-100" alt="Rome, Italy" />
+             <div class="card-body-custom">
+  <div class="title-price-wrapper d-flex justify-content-between align-items-center">
+    <p class="destination-title mb-0">Rome, Italty</p>
+    <p class="price mb-0">$5,42k</p>
+  </div>
+  <div class="trip-info">
+    <img src="images/arrow.png" class="arrow" alt="arrow">
+    10 Days Trip
+  </div>
+</div>
+
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card-custom">
+              <img src="images/second.jpg" alt="img-fluid" alt="London, UK" />
+                 <div class="card-body-custom">
+  <div class="title-price-wrapper d-flex justify-content-between align-items-center">
+    <p class="destination-title mb-0">London, UK</p>
+    <p class="price mb-0">$4.2k</p>
+  </div>
+  <div class="trip-info">
+    <img src="images/arrow.png" class="arrow" alt="arrow">
+    12 Days Trip
+  </div>
+</div>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="col-12 col-md-6 col-lg-4 position-relative">
+            <div class="card-custom" style="z-index: 10;">
+              <img src="images/third.png" class="img-fluid" alt="Full Europe" />
+              <div class="card-body-custom">
+  <div class="title-price-wrapper d-flex justify-content-between align-items-center">
+    <p class="destination-title mb-0">Full Europe</p>
+    <p class="price mb-0">$15k</p>
+  </div>
+  <div class="trip-info">
+    <img src="images/arrow.png" class="arrow" alt="arrow">
+    28 Days Trip
+  </div>
+</div>
+ </div><img src="images/spring.png" class="img-fluid spring-img" alt="spring">
+          </div>
+        </div>
+      </div>
+</div>
+</section>
+
+<!--sale section end-->
+<!--trip section-->
+<section class="trip" data-aos="fade-up"
+     data-aos-duration="3000">
+ <div class="container py-5">
+  <div class="row align-items-center">
+    
+    <!-- Left: Steps -->
+    <div class="col-md-6 mb-4 mb-md-0 col-lg-6 col-12">
+      <h6 class="text-muted text8">Easy and Fast</h6>
+      <h2 class="fw-bold mb-4 text6">Book Your Next Trip <br> In 3 Easy Steps</h2>
+
+      <div class="step d-flex align-items-start mb-3 p-2 rounded" id="step1">
+        <div class="step-icon bg-warning text-white me-3">
+          <img src="images/mud.png" class="img-fluid">
+        </div>
+        <div>
+          <h6 class="fw-bold mb-1">Choose Destination</h6>
+          <p class="mb-0 text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+      </div>
+
+      <div class="step d-flex align-items-start mb-3 p-2 rounded" id="step2">
+        <div class="step-icon bg-danger text-white me-3">
+          <img src="images/payment.png" class="img-fluid">
+        </div>
+        <div>
+          <h6 class="fw-bold mb-1">Make Payment</h6>
+          <p class="mb-0 text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+      </div>
+
+      <div class="step d-flex align-items-start mb-3 p-2 rounded" id="step3">
+        <div class="step-icon bg-info text-white me-3">
+          <img src="images/export.png" class="img-fluid">
+        </div>
+        <div>
+          <h6 class="fw-bold mb-1">Reach Airport on Selected Date</h6>
+          <p class="mb-0 text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Trip Card -->
+   
+    <!-- Right: Trip Card -->
+    <div class="col-12 col-md-6 col-lg-6 position-relative">
+      <div class="main-trip-card">
+        <img src="images/girl.jpg" alt="Trip to Greece" />
+
+        <div class="trip-infos">
+          <h5>Trip To Greece</h5>
+          <p>14–29 June | by Robbin Joe</p>
+
+          <div class="icons-row d-flex align-items-center">
+            <img src="images/LEAF.png" class="LEAF img-fluid">
+            <img src="images/map.png" class="map img-fluid">
+            <img src="images/send.png" class="send img-fluid">
+          </div>
+          <div class="people-going mt-4">
+            <i class="bi bi-people-fill"></i> 24 people going
+          </div>
+        </div>
+<i class="bi bi-heart heart-icon"></i>
+        <!-- Overlapping Small Card -->
+        <div class="overlap-card">
+          <div class="d-flex align-items-center mb-2">
+            <img src="images/moscow.png" class="img-fluid" alt="Rome Avatar" />
+            <div>
+              <small class="text-muted">Ongoing</small><br>
+              <strong>Trip to Rome</strong>
+            </div>
+          </div>
+          <div class="progress-container">
+            <small class="text-primary">40% completed</small>
+          </div>
+          <div class="progress mt-1">
+            <div class="progress-bar bg-primary"data-progress="40"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+  </div>
+</div>
+
+</section>
+
+<!--trip section end-->
+<!--testomony-->
+<section class="testimonials-section" data-aos="fade-up"
+     data-aos-duration="3000">
+ <div class="container testimonial-section">
+  <div class="row align-items-start">
+    <div class="col-lg-6 testimonial-texts">
+      <h5>Testimonials</h5>
+      <h2 class="text6">What People Say About Us</h2>
+      <div class="dots">
+        <div class="dot active" data-index="0"></div>
+        <div class="dot" data-index="1"></div>
+        <div class="dot" data-index="2"></div>
+        <div class="dot" data-index="3"></div>
+      </div>
+    </div>
+
+    <div class="col-lg-6 position-relative">
+      <div class="testimonial-scroll" id="testimonialScroll">
+        <div class="testimonial-wrapper">
+          <img
+            src="images/person.png"
+            alt="Chris Thomas"
+            class="testimonial-img"
+          />
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p class="mt-3 text55">
+               “On the Windows talking painted pasture yet its express parties use. Sure last upon he same as knew next. Of believed or diverted no.”
+              </p>
+              <h4 class="mt-5">Mike taylor</h4>
+              <span class="mt-2">Lahore, Pakistan</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-wrapper">
+          <img
+            src="images/person.png"
+            alt="Sara Smith"
+            class="testimonial-img"
+          />
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p class="mt-3">
+                “Absolutely love the service! Everything was perfect from start to
+                finish.”
+              </p>
+              <h4 class="mt-5">Sara Smith</h4>
+              <span class="mt-2">Marketing Director</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-wrapper">
+          <img
+            src="https://randomuser.me/api/portraits/men/12.jpg"
+            alt="David Wilson"
+            class="testimonial-img"
+          />
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p class="mt-3">
+                “Professional team, fast delivery, and amazing quality. Highly
+                recommended.”
+              </p>
+              <h4 class="mt-5">David Wilson</h4>
+              <span class="mt-2">Business Owner</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-wrapper">
+          <img
+            src="https://randomuser.me/api/portraits/women/29.jpg"
+            alt="Emma Davis"
+            class="testimonial-img"
+          />
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p>
+                “Best experience I've had in years. They truly care about their
+                customers.”
+              </p>
+              <h4>Emma Davis</h4>
+              <span>Product Manager</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="arrow-controls">
+        <button class="arrow-btn" id="scrollUp"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"><path d="m12 6.586-8.707 8.707 1.414 1.414L12 9.414l7.293 7.293 1.414-1.414L12 6.586z"/></svg></button>
+                <button class="arrow-btn" id="scrollDown"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"><path d="M12 17.414 3.293 8.707l1.414-1.414L12 14.586l7.293-7.293 1.414 1.414L12 17.414z"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+<!--brand slider section start-->
+<section class="brand" data-aos="fade-up"
+     data-aos-duration="3000">
+  <div class="container">
+    <div class="row">
+      <div class="owl-carousel">
+        <div class="brand-card">
+          <img src="images/carosel.png" class="img-fluid" alt="slide">
+        </div>
+        <div class="brand-card">
+          <img src="images/carosel8.png" class="img-fluid" alt="slide">
+        </div>
+        <div class="brand-card">
+          <img src="images/carosel9.png" class="img-fluid" alt="slide">
+        </div>
+        <div class="brand-card">
+          <img src="images/carosel3.png" class="img-fluid" alt="slide">
+        </div>
+        <div class="brand-card">
+          <img src="images/carosel4.png" class="img-fluid" alt="slide">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--brand slider section end-->
+
+<!--subscribe section start-->
+<!-- subscribe section start -->
+<section class="subscribe-section py-5 position-relative" data-aos="fade-up"
+     data-aos-duration="3000">
+  <div class="container">
+    <div class="subscribe-box p-4 p-md-5 position-relative bg-light">
+
+      <!-- Left decorative image -->
+      <img src="images/left1.png" alt="decor" class="img-fluid decor-left">
+
+      <!-- Right decorative image -->
+      <img src="images/right1.png" alt="decor" class="img-fluid decor-right">
+
+      <!-- Telegram icon -->
+      <img src="images/tel.png" alt="tel" class="img-fluid telegram-icon">
+
+      <h4 class="text-center mb-4 mb-md-5 text99">
+        Subscribe to get information, latest news and other interesting offers about Jadoo
+      </h4>
+
+      <form class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-3">
+        <div class="position-relative f_item">
+          <span class="email-icon">
+            <img src="images/msg.png" alt="msg" class="img-fluid">
+          </span>
+          <input type="email" id="form" class="form-control e_item ps-5 py-2" placeholder="Your email">
+        </div>
+        <button class="btn  text-white b_item">Subscribe</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Star image outside bottom right -->
+  <img src="images/staru.png" alt="star" class="img-fluid star-decor">
+</section>
+
+<!--subscribe section end-->
+
+<!-- Footer -->
+<footer class="footer-section  position-relative" data-aos="fade-up"
+     data-aos-duration="3000">
+  <div class="container">
+    <div class="row gy-4 align-items-start">
+      <!-- Jadoo -->
+      <div class="col-md-3 ps-4 pencil"> <!-- shifted right -->
+        <h5 class="yard">Jadoo.</h5>
+        <p class="bogdad">Book your trip in minute, get full control for much longer.</p>
+      </div>
+
+      <!-- Company -->
+      <div class="col-md-2 ps-5 compi">
+        <h6 class="don mb-3">Company</h6>
+        <ul class="list-unstyled mb-2">
+          <li class="mb-2"><a href="#" class="medium">About</a></li>
+          <li class="mb-2"><a href="#" class="medium">Careers</a></li>
+          <li class="mb-2"><a href="#" class="medium">Mobile</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-2 ps-5 compi">
+        <h6 class="don mb-3">Contact</h6>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="#" class="medium">Help/FAQ</a></li>
+          <li class="mb-2"><a href="#" class="medium">Press</a></li>
+          <li class="mb-2"><a href="#" class="medium">Affiliates</a></li>
+        </ul>
+      </div>
+
+      <!-- More -->
+      <div class="col-md-2 ps-5 compi">
+        <h6 class="don mb-3">More</h6>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="#" class="medium">Airlinefees</a></li>
+          <li class="mb-2"><a href="#" class="medium">Airline</a></li>
+          <li class="mb-2"><a href="#" class="medium">Low fare tips</a></li>
+        </ul>
+      </div>
+
+      <!-- App Section -->
+      <div class="col-md-3 text-md-cente text-sm-centerr"> 
+        <div class="mb-3 hekim">
+          <a href="#"><img src="images/face.png" class="img-fluid list2 me-2"></a>
+          <a href="#"><img src="images/insta.png" class="img-fluid list2 me-2"></a>
+          <a href="#"><img src="images/twitter.png" class="img-fluid list2"></a>
+        </div>
+        <p class="atlas">Discover our app</p>
+        <div class="last">
+          <a href="#"><img src="images/google.png" class="img-fluid last1 me-2"></a>
+          <a href="#"><img src="images/apple.png" class="img-fluid last1"></a>
+        </div>
+      </div>
+    </div>
+    <!-- All Rights Reserved -->
+    <div class="all-rights text-center mb-5">
+      All rights reserved @jadoo.co
+    </div>
+  </div>
+</footer>
+
+       
+
+
+
+
+
+
+
+<script src="js/jquery.min.js"></script>
+<script src="asset/aos/aos.js"></script>
+<script src="asset/dist/owl.carousel.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+ <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
